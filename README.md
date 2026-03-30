@@ -17,12 +17,16 @@ I have had to split the file into 2 smaller zips(githubs max file size is 2gb)
 Additionally, you can download individual chapters from the downloads folder:  
 [Images](https://github.com/s1ddly/Berserk-DL/tree/main/Downloads/Images)    
 [PDF's](https://github.com/s1ddly/Berserk-DL/tree/main/Downloads/Pdfs)    
+
+btw if u just put github.dev instead of github.com in the url, it opens up a local vs code like env! This is super useful cause u can just select and download the pdfs directly without having to download all the images seperately. The current local repo only contains pdfs (deleted the images just to save some space) so for that reason PLEASE DO NOT USE GIT PULL OR GIT CLONE to download this otherwise u might be wasting space and network bandwidth getting stuff u probably don't need!
+
   
 ## Issues  
 Chapter 83 and 364 had issues with the line endings(they were using the windows carriage return in the html, meaning bash and curl couldn't parse it properly)  
 I had to manually download the images for those ones.  
   
 ## Stats  
+The new `downloader.sh` now downloads chapters in parallel so it's super fast, and it also asks u if u want to start downloading from a particular chapter just in case it stopped randomly midway.
 Start time 2:34pm  
 End time 3:12pm  
 Total runtime: 38 minutes  
